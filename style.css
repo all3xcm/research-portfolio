@@ -1,0 +1,82 @@
+/* This file dictates the style of the entire website */
+
+body {
+    background-color: white;
+    color: #222222;
+
+    font-family: Georgia, serif;
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 20px;
+
+    line-height: 1.6;
+}
+
+h1 {
+
+    color: #990000;
+
+    text-align: center;
+
+    margin-bottom: 10px;
+}
+
+h2 {
+
+    color: #444444;
+
+    border-bottom: 2px solid #cccccc;
+
+    padding-bottom: 5px;
+}
+
+nav {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+nav a {
+
+    text-decoration: none;
+
+    color: #0055aa;
+
+    font-weight: bold;
+}
+
+nav a: hover {
+
+    color: #ff6600;
+}
+
+.card {
+
+    border: 1px solid #dddddd;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+img {
+
+    max-width: 100%;
+
+    border-radius: 10px;
+}
+
+/* use variables at the top to simplify dark mode integration */
+/* still need to reference style in html files */
