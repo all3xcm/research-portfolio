@@ -1,5 +1,6 @@
 /* This file dictates the style of the entire website */
 
+/* General parameters for HTML objects */
 body {
     background-color: white;
     color: #222222;
@@ -76,6 +77,26 @@ img {
     max-width: 100%;
 
     border-radius: 10px;
+}
+
+/* Biography Class Parameters */
+
+.bio-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.bio-text {
+    flex: 2;
+}
+
+.bio-image {
+    flex: 1;
+}
+
+.bio-image img {
+    width: 100%
 }
 
 /* use variables at the top to simplify dark mode integration */
