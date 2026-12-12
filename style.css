@@ -59,7 +59,6 @@ img {
     display: flex;
     align-items: center;
     gap: 40px;
-    background-color: red;
 }
 
 .bio-text {
