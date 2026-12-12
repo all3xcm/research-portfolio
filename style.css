@@ -11,18 +11,52 @@ body {
     line-height: 1.6;
 }
 
-h1 {
+h1 { /* big titles */
     color: #990000;
     text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    font-style: normal;
     margin-bottom: 10px;
 }
 
-h2 {
+h2 { /* headers */
     color: #444444;
+    text-align: left;
+    font-size: 2rem;
+    font-weight: 500;
+    font-style: normal;
     border-bottom: 2px solid #cccccc;
     padding-bottom: 5px;
 }
 
+h3 { /* major category */
+    color: #444444;
+    text-align: left;
+    font-size: 1.5rem;
+    font-weight: 300;
+    font-style: normal;
+    padding-bottom: 5px;
+}
+
+h4 { /* minor category */
+    color: #444444;
+    text-align: left;
+    font-size: 1.3rem;
+    font-weight: 300;
+    font-style: normal;
+    padding-bottom: 5px;
+}
+
+h5 { /* sub category */
+    color: #444444;
+    text-align: left;
+    font-size: 1.3rem;
+    font-weight: 300;
+    font-style: italic;
+    padding-bottom: 5px;
+}
+    
 nav {
     display: flex;
     justify-content: center;
