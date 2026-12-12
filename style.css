@@ -53,8 +53,14 @@ img {
     border-radius: 10px;
 }
 
-/* Biography Class Parameters */
+/* Header Class Parameters */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
+/* Biography Class Parameters */
 .bio-content {
     display: flex;
     align-items: center;
