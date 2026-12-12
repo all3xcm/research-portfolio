@@ -33,7 +33,7 @@ h2 { /* headers */
 h3 { /* major category */
     color: #444444;
     text-align: left;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     font-weight: 300;
     font-style: normal;
     padding-bottom: 5px;
@@ -42,13 +42,22 @@ h3 { /* major category */
 h4 { /* minor category */
     color: #444444;
     text-align: left;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     font-weight: 300;
     font-style: normal;
     padding-bottom: 5px;
 }
 
 h5 { /* sub category */
+    color: #444444;
+    text-align: left;
+    font-size: 1.3rem;
+    font-weight: 300;
+    font-style: normal;
+    padding-bottom: 5px;
+}
+
+h6 { /* sub category */
     color: #444444;
     text-align: left;
     font-size: 1.3rem;
