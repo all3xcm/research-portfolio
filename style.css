@@ -1,9 +1,25 @@
 /* This file dictates the style of the entire website */
 
+:root {
+    --background: #FFFFFF; /* white */
+    --strong-text: #990000; /* black */
+    --medium-text: #444444; /* dark grey */
+    --light-text: #222222; /* grey */
+    --accent: #B8860B; /* yellow */
+}
+
+.dark-mode {    
+    --background: #181818;    /* charcoal black */
+    --strong-text: #FFFFFF;   /* white */
+    --medium-text: #D0D0D0;   /* light grey */
+    --light-text: #A0A0A0;    /* muted grey */
+    --accent: #B388EB;        /* lavender purple */
+}
+
 /* General parameters for HTML objects */
 body {
-    background-color: white;
-    color: #222222;
+    background-color: var(--background);
+    color: var(--light-text);
     font-family: Georgia, serif;
     max-width: 1000px;
     margin: auto;
@@ -12,7 +28,7 @@ body {
 }
 
 h1 { /* big titles */
-    color: #990000;
+    color: var(--strong-text);
     text-align: center;
     font-size: 3rem;
     font-weight: 700;
@@ -21,7 +37,7 @@ h1 { /* big titles */
 }
 
 h2 { /* headers */
-    color: #444444;
+    color: var(--medium-text);
     text-align: left;
     font-size: 2rem;
     font-weight: 500;
@@ -31,7 +47,7 @@ h2 { /* headers */
 }
 
 h3 { /* major category */
-    color: #444444;
+    color: var(--medium-text);
     text-align: left;
     font-size: 1.8rem;
     font-weight: 300;
@@ -40,7 +56,7 @@ h3 { /* major category */
 }
 
 h4 { /* minor category */
-    color: #444444;
+    color: var(--medium-text);
     text-align: left;
     font-size: 1.5rem;
     font-weight: 300;
@@ -49,7 +65,7 @@ h4 { /* minor category */
 }
 
 h5 { /* sub category */
-    color: #444444;
+    color: var(--medium-text);
     text-align: left;
     font-size: 1.3rem;
     font-weight: 300;
@@ -58,7 +74,7 @@ h5 { /* sub category */
 }
 
 h6 { /* sub category */
-    color: #444444;
+    color: var(--medium-text);
     text-align: left;
     font-size: 1.3rem;
     font-weight: 300;
