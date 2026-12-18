@@ -119,6 +119,19 @@ img {
     align-items: center;
 }
 
+header::after {
+    content: "";
+    display: block;
+    width: 90%;
+    height: 2px;
+    background-color: var(--accent);
+    margin: 0 auto;
+}
+
+header {
+    margin-bottom: 40px;
+}    
+
 /* Biography Class Parameters */
 .bio-content {
     display: flex;
