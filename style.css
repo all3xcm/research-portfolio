@@ -42,7 +42,6 @@ h2 { /* headers */
     font-size: 2rem;
     font-weight: 500;
     font-style: normal;
-    border-bottom: 2px solid #cccccc;
     padding-bottom: 5px;
 }
 
@@ -86,7 +85,7 @@ nav {
     display: flex;
     justify-content: center;
     gap: 0px;
-    margin-bottom: 30px;
+    margin-bottom: 10px;
 }
 
 nav a {
