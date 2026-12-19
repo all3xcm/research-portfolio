@@ -132,6 +132,7 @@ header::after {
     content: "";
     display: block;
     width: 90%;
+    max-width: 1600px;
     height: 2px;
     background-color: var(--accent);
     margin: 0 auto;
