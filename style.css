@@ -85,18 +85,28 @@ h6 { /* sub category */
 nav {
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 0px;
     margin-bottom: 30px;
 }
 
 nav a {
+    display: block;
+    padding: 12px 20px;
     text-decoration: none;
-    color: #0055aa;
+    color: var(--strong-text);
     font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav a.active {
+    background-color: var(--accent);
+    color: var(--background);
 }
 
 nav a: hover {
-    color: #ff6600;
+    background-color: var(--accent);
+    color: var(--background);
 }
 
 .card {
